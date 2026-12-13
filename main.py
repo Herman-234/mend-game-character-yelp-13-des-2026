@@ -15,6 +15,8 @@ import os
 # legendary sword against a tutorial rat is the whole tragedy in
 # numbers, "while checking his phone" names the real boss, and
 # "Would not respawn for him" only a game character can say.
+# Revised after a local run: kept the line byte-identical so the
+# judged text matches CANDIDATES.md and README.md exactly.
 LINE = (
     "\u2605\u2606\u2606\u2606\u2606 Carried 99 potions, a legendary "
     "sword, and full armor \u2014 he still fed me to a tutorial rat "
