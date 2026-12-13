@@ -1,15 +1,54 @@
-# Candidates
+# Candidates — Your Game Character's One-Line Yelp Review of How You Play
 
-1. **(chosen)** ★☆☆☆☆ He hoarded 99 healing potions 'for the final boss,' let me die to a tutorial rat, then reloaded and did it again — 0/10, would not be played again.
-2. ★★☆☆☆ Skipped every cutscene, then asked 'wait, who's that?' for 40 hours; also made me jump off the same cliff 12 times 'to see if there's loot down there.'
-3. ★☆☆☆☆ He named me xX_DragonSlayer_Xx, dressed me in a chicken hat, and uses me as a storage mule — I have a tragic backstory, sir, not just inventory slots.
+Competition: `u-azazex-your-game-character-s-one-line-yelp-review-d1c01153`
+($2 pool, 10 paid, free entry, opens 13 Dec 2026 07:10 WIB, closes
+14 Dec 2026 06:50 WIB). Gate: exactly one line, at most 199 characters —
+a Yelp review written by the game character about the player.
 
-## Why #1
+Method: stack exact numbers so the inventory IS the tragedy, keep the
+character's point of view in every clause, use real Yelp furniture
+(star rating, service, would-not-return), and end on a kicker only a
+game character could say. No generic "he plays badly" shrug; every
+candidate is a concrete scene with counts and a death.
 
-Potion-hoarding is the one player sin every gamer instantly recognises in
-themselves, so the review lands as self-own, not just a joke about someone
-else. It is concrete (99 potions, a tutorial rat — the weakest enemy in any
-game), the contrast between "final boss" preparation and dying to a rat is
-the punchline, and "reloaded and did it again" adds a second beat: the
-player learned nothing. It also reads like a real Yelp review — star rating,
-specific complaint, verdict ("would not be played again").
+## Candidate A — tutorial rat ★ CHOSEN
+
+> ★☆☆☆☆ Carried 99 potions, a legendary sword, and full armor — he still fed me to a tutorial rat while checking his phone. Would not respawn for him.
+
+Details: 99 potions, legendary sword, full armor, tutorial rat, phone.
+The inventory list escalates the absurdity — everything needed to
+survive, none of it used — then the weakest enemy in the game collects
+the kill because the player was looking at his phone. "Would not
+respawn for him" is impossible for any reviewer except a game character.
+
+## Candidate B — fall damage
+
+> ★★☆☆☆ Survived 14 boss fights and a dragon, then he walked me off a 3-meter ledge 6 times in a row 'to test fall damage.' Service: gravity.
+
+Details: 14 boss fights, dragon, 3-meter ledge, 6 times. The contrast
+works and "Service: gravity" is pure Yelp. Weakness: fall-damage
+testing is a stock gamer joke, and the kicker is a label, not a verdict
+only this character could deliver.
+
+## Candidate C — hoarded elixirs
+
+> ★☆☆☆☆ Died 23 times holding 47 elixirs he was 'saving for later.' Later never came. Ambiance: my own gravestone, again.
+
+Details: 23 deaths, 47 elixirs, saving for later. Every RPG player is
+guilty of this, which is also the weakness: it is the genre's most worn
+observation, and the numbers decorate a joke that survives without them.
+
+## Scoring (on-brief first, then sharpness)
+
+| Criterion | A (rat) | B (ledge) | C (elixirs) |
+|---|---|---|---|
+| One line, ≤199 chars, character reviewing player | pass | pass | pass |
+| Yelp furniture (stars/service/ambiance/return) | stars + respawn-again | stars + service | stars + ambiance |
+| Numbers are the joke, not background | **99 potions vs tutorial rat** | 14 bosses vs 3 meters | amounts removable |
+| Concrete scene, escalating detail | sword→armor→rat→phone | dragon→ledge x6 | gravestone again |
+| Kicker only a character can say | **"Would not respawn for him"** | none | stock "later never came" |
+
+**Winner: A.** It is the only candidate where the full inventory makes
+the death funnier, the phone detail convicts the player in five words,
+and the final line twists "would not return" into respawn language no
+human reviewer could use. B is runner-up; C is last on cliché.
